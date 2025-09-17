@@ -8,7 +8,7 @@ require 'httparty'
 API_URL = 'https://api.github.com/repos/tabler/tabler-icons/releases/latest'
 response = HTTParty.get(API_URL)
 tag_name = response['tag_name']
-download_url = response['assets'][0]['browser_download_url']
+download_url = response['zipball_url']
 
 # Download the latest release
 `curl '#{download_url}' -L --output tmp/tabler_icons.zip`
@@ -19,9 +19,9 @@ download_url = response['assets'][0]['browser_download_url']
 # Copy it over
 `
   mkdir -p icons;
-  mv -f tmp/svg/outline/* icons/;
-  cd tmp/svg/filled;
-  for f in *; do NEW=${f%.svg}-filled.svg; mv -f ${f} "../../../icons/${NEW}"; done;
+  mv -f tmp/tabler-tabler-icons-*/icons/outline/* icons/;
+  cd tmp/tabler-tabler-icons-*/icons/filled;
+  for f in *; do NEW=${f%.svg}-filled.svg; mv -f ${f} "../../../../icons/${NEW}"; done;
 `
 
 # Cleanup

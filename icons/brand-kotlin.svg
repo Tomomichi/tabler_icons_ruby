@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-kotlin">
+<!--
+tags: [programming, language, programmer, development, developer, technology]
+category: Brand
+version: "1.32"
+unicode: "ed6d"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M20 20h-16v-16h16"></path>
   <path d="M4 20l16 -16"></path>
   <path d="M4 12l8 -8"></path>

@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-line-dashed">
+<!--
+tags: [geometric, segment, link, connection]
+version: "1.39"
+unicode: "eea7"
+category: Design
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M5 12h2"></path>
   <path d="M17 12h2"></path>
   <path d="M11 12h2"></path>

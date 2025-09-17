@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-list">
+<!--
+tags: [task, unordered, bullets, agenda, shopping]
+category: Text
+version: "1.2"
+unicode: "eb6b"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M9 6l11 0"></path>
   <path d="M9 12l11 0"></path>
   <path d="M9 18l11 0"></path>

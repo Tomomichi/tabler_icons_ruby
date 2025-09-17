@@ -1,3 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-backslash">
+<!--
+tags: [symbol, character, typography, escape, code, text, programming, syntax, keyboard, punctuation]
+category: Math
+version: "2.21"
+unicode: "fab9"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M7 5l10 14"></path>
 </svg>

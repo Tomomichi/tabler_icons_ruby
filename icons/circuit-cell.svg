@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circuit-cell">
+<!--
+tags: [electric, diagram, electricity, battery, power]
+category: Electrical
+version: "1.77"
+unicode: "f277"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M2 12h8"></path>
   <path d="M14 12h8"></path>
   <path d="M10 5v14"></path>

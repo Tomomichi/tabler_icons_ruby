@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-stack-forward">
+<!--
+tags: [layers, depth, foreground, arrangement, advance, position, sequence, structure, order, arrange]
+version: "2.40"
+unicode: "fd28"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M12 5l-8 4l8 4l8 -4l-8 -4" fill="currentColor"></path>
   <path d="M10 12l-6 3l8 4l8 -4l-6 -3"></path>
 </svg>

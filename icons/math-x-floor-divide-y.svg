@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-math-x-floor-divide-y">
+<!--
+tags: [math, expression, equation, floor, division]
+category: Math
+unicode: "10073"
+version: "3.20"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M1.5 19l18 -18"></path>
   <path d="M4.5 22l18 -18"></path>
   <path d="M18 15l3 4"></path>

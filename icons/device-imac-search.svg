@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-device-imac-search">
+<!--
+category: Devices
+tags: [find, locate, explore, discover, seek, hunt, probe, scan, survey, inspect]
+version: "2.10"
+unicode: "f880"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M11 17h-7a1 1 0 0 1 -1 -1v-12a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v8"></path>
   <path d="M3 13h10"></path>
   <path d="M8 21h4"></path>

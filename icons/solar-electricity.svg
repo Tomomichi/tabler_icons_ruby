@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-solar-electricity">
+<!--
+tags: [power, energy, renewable, panel, sunlight, green, sustainable, generation, technology, efficiency]
+version: "2.37"
+unicode: "fcc1"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 6.28v11.44a1 1 0 0 0 1.243 .97l6 -1.5a1 1 0 0 0 .757 -.97v-8.44a1 1 0 0 0 -.757 -.97l-6 -1.5a1 1 0 0 0 -1.243 .97z"></path>
   <path d="M8 6v12"></path>
   <path d="M12 12h-8"></path>

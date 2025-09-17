@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-container-off">
+<!--
+category: Design
+tags: [element, html, block, store, inside]
+version: "1.65"
+unicode: "f107"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M20 4v.01"></path>
   <path d="M20 20v.01"></path>
   <path d="M20 16v.01"></path>

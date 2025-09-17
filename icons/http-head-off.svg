@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-http-head-off">
+<!--
+category: Computers
+tags: [header, disable, metadata, info, network, request, omit, down, halt, block]
+unicode: "100e4"
+version: "3.26"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 16v-8"></path>
   <path d="M7 8v8"></path>
   <path d="M3 12h4"></path>

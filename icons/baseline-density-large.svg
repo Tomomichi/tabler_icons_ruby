@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-baseline-density-large">
+<!--
+tags: [large, sizeable, oversized, big, bulky, massive, huge, gigantic, substantial, enormous]
+version: "2.11"
+unicode: "f9f0"
+category: Text
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 4h16"></path>
   <path d="M4 20h16"></path>
 </svg>

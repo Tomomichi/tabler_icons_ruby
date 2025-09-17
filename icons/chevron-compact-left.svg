@@ -1,3 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-compact-left">
+<!--
+tags: [navigation, direction, arrow, toggle, previous, leftward, back, slide, reverse, shift]
+category: Arrows
+version: "2.24"
+unicode: "faf1"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M13 20l-3 -8l3 -8"></path>
 </svg>

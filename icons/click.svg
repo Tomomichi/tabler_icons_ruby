@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-click">
+<!--
+tags: [select, cursor]
+version: "1.5"
+unicode: "ebbc"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 12l3 0"></path>
   <path d="M12 3l0 3"></path>
   <path d="M7.8 7.8l-2.2 -2.2"></path>

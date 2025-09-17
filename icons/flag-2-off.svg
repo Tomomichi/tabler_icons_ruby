@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-flag-2-off">
+<!--
+category: Map
+tags: [banner, pin, report, map, warning, alert]
+version: "1.65"
+unicode: "f12c"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M5 14h9m4 0h1v-9h-10m-4 0v16"></path>
   <path d="M3 3l18 18"></path>
 </svg>

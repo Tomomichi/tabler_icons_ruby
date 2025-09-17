@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circle-percentage">
+<!--
+tags: [finance, discount, interest, rate, calculation, measurement, ratio, percent, statistics, math]
+version: "2.45"
+unicode: "fd7b"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
   <path d="M9 15.075l6 -6"></path>
   <path d="M9 9.105v.015"></path>

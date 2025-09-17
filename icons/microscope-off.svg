@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-microscope-off">
+<!--
+category: Health
+tags: [school, education, learning, laboratory, experimental, chemistry, biology, medical, bacteria, technology, test]
+unicode: "f40e"
+version: "1.94"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M5 21h14"></path>
   <path d="M6 18h2"></path>
   <path d="M7 18v3"></path>

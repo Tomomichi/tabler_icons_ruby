@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-sunglasses">
+<!--
+tags: [summer, sun, look, shades, eyewear]
+category: Health
+version: "1.73"
+unicode: "f239"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M8 4h-2l-3 10"></path>
   <path d="M16 4h2l3 10"></path>
   <path d="M10 16h4"></path>

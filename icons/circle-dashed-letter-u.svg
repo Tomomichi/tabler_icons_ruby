@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circle-dashed-letter-u">
+<!--
+tags: [alphabet, uppercase, character, text, symbol, type, font, typography, letter, writing]
+category: Letters
+unicode: "ff85"
+version: "3.11"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 8v6a2 2 0 1 0 4 0v-6"></path>
   <path d="M8.56 3.69a9 9 0 0 0 -2.92 1.95"></path>
   <path d="M3.69 8.56a9 9 0 0 0 -.69 3.44"></path>

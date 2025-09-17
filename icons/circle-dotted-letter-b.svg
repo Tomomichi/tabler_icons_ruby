@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circle-dotted-letter-b">
+<!--
+tags: [bravo, second-letter, consonant, backup, beta, second, subsection, subordinate, quick]
+category: Letters
+unicode: "ff7e"
+version: "3.11"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 16h2a2 2 0 1 0 0 -4h-2h2a2 2 0 1 0 0 -4h-2z"></path>
   <path d="M7.5 4.21v.01"></path>
   <path d="M4.21 7.5v.01"></path>

@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-box-margin">
+<!--
+tags: [css, cascading, style, section, space, text, content, outside, container]
+category: Design
+version: "1.39"
+unicode: "ee0b"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M8 8h8v8h-8z"></path>
   <path d="M4 4v.01"></path>
   <path d="M8 4v.01"></path>

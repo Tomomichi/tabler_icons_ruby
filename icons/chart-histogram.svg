@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chart-histogram">
+<!--
+tags: [graph, diagram, curves, analytics]
+unicode: "f65c"
+version: "1.119"
+category: Charts
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 3v18h18"></path>
   <path d="M20 18v3"></path>
   <path d="M16 16v5"></path>

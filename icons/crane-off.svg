@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-crane-off">
+<!--
+category: Vehicles
+tags: [construction, building, machine, lifting]
+version: "1.65"
+unicode: "f109"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M6 21h6"></path>
   <path d="M9 21v-12"></path>
   <path d="M9 5v-2l-1 1"></path>

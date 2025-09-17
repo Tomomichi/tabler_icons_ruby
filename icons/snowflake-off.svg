@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-snowflake-off">
+<!--
+category: Weather
+tags: [winter, weather, cold, frost]
+version: "1.67"
+unicode: "f1a8"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 4l2 1l2 -1"></path>
   <path d="M12 2v6m1.196 1.186l1.804 1.034"></path>
   <path d="M17.928 6.268l.134 2.232l1.866 1.232"></path>

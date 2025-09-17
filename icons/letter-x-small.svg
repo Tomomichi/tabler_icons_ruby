@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-letter-x-small">
+<!--
+tags: [x, x-ray, twenty-fourth, letter, alphabet, character, typeface, glyph, script, symbol]
+category: Letters
+version: "2.38"
+unicode: "fcde"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 8l4 8"></path>
   <path d="M10 16l4 -8"></path>
 </svg>

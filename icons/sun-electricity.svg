@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-sun-electricity">
+<!--
+tags: [solar, energy, renewable, sunlight, power, generate, convert, green, sustainable, eco-friendly]
+version: "2.37"
+unicode: "fcc2"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M8 12a4 4 0 0 0 4 4m0 -8a4 4 0 0 0 -4 4"></path>
   <path d="M3 12h1"></path>
   <path d="M12 3v1"></path>

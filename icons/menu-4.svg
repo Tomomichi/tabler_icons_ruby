@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-menu-4">
+<!--
+tags: [list, arrange, directory, navigation, panel, select, catalog, structure, options, layout]
+unicode: "ff42"
+version: "3.10"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M7 6h10"></path>
   <path d="M4 12h16"></path>
   <path d="M7 12h13"></path>

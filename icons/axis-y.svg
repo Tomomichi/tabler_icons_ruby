@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-axis-y">
+<!--
+tags: [math, geometry]
+category: Arrows
+version: "1.43"
+unicode: "ef46"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M11 20h-.01"></path>
   <path d="M15 20h-.01"></path>
   <path d="M19 20h-.01"></path>

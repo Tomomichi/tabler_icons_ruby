@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-mood-edit">
+<!--
+tags: [modify, alter, change, revise, update, adjust, rewrite, emotion, edit, smiley]
+version: "2.12"
+unicode: "fa05"
+category: Mood
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M20.955 11.104a9 9 0 1 0 -9.895 9.847"></path>
   <path d="M9 10h.01"></path>
   <path d="M15 10h.01"></path>

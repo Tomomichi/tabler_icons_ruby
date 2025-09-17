@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circle-dotted-letter-p">
+<!--
+tags: [papa, sixteenth-letter, consonant, point, place, path, pair, plan, push, pull]
+category: Letters
+unicode: "ff70"
+version: "3.11"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 12h2a2 2 0 1 0 0 -4h-2v8"></path>
   <path d="M7.5 4.21v.01"></path>
   <path d="M4.21 7.5v.01"></path>

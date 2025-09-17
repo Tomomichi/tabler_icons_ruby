@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-route-x-2">
+<!--
+category: Map
+tags: [x-route, route-x, path, journey, direction, trail, navigate, travel, way, crossing]
+version: "2.36"
+unicode: "fcad"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 17l4 4"></path>
   <path d="M7 17l-4 4"></path>
   <path d="M17 3l4 4"></path>

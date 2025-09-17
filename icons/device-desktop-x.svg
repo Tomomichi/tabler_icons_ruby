@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-device-desktop-x">
+<!--
+category: Devices
+tags: [remove, delete, erase, cancel, discard, omit, exclude, obliterate, purge, terminate]
+version: "2.10"
+unicode: "f870"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M13 16h-9a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v8"></path>
   <path d="M7 20h6.5"></path>
   <path d="M9 16v4"></path>

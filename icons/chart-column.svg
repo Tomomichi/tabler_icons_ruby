@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chart-column">
+<!--
+tags: [analytics, data, visualization, bar, statistics, vertical, graph, comparison, display, presentation]
+category: Charts
+unicode: "ffa5"
+version: "3.12"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 20h3"></path>
   <path d="M17 20h3"></path>
   <path d="M10.5 20h3"></path>

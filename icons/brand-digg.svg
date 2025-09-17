@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-digg">
+<!--
+tags: [news, content, share, viral, articles, community, discovery, insights, topics, media]
+category: Brand
+version: "2.18"
+unicode: "fa73"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M6 15h-3v-4h3"></path>
   <path d="M15 15h-3v-4h3"></path>
   <path d="M9 15v-4"></path>
