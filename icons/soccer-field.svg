@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-soccer-field">
+<!--
+tags: [football, pitch, player, vall, goal, goalkeeper, kick, ball, score, sport, sportsman]
+category: Sport
+version: "1.34"
+unicode: "ed92"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
   <path d="M3 9h3v6h-3z"></path>
   <path d="M18 9h3v6h-3z"></path>

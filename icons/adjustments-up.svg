@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-adjustments-up">
+<!--
+category: System
+tags: [settings, increase, raise, grow, ascend, elevate, boost, uplift, rise, amplify]
+version: "2.10"
+unicode: "f80c"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
   <path d="M6 4v4"></path>
   <path d="M6 12v8"></path>

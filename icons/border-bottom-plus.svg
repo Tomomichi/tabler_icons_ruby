@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-border-bottom-plus">
+<!--
+category: Design
+tags: [add, bottom, increase, augment, expand, enclose, edge, underline, extend, boost]
+unicode: "fdbd"
+version: "3.0"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 20h16"></path>
   <path d="M4 16v-.01"></path>
   <path d="M20 16v-.01"></path>

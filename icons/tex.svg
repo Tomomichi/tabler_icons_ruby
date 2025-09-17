@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-tex">
+<!--
+tags: [file, document, type, format, filetype]
+category: Text
+unicode: "f4e0"
+version: "1.99"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M9 8v-1h-6v1"></path>
   <path d="M6 15v-8"></path>
   <path d="M21 15l-5 -8"></path>

@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-man">
+<!--
+tags: [guy, boy, male, gender]
+version: "1.0"
+unicode: "eae6"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 16v5"></path>
   <path d="M14 16v5"></path>
   <path d="M9 9h6l-1 7h-4z"></path>

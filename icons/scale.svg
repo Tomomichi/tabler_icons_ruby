@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-scale">
+<!--
+tags: [weigh, balance, amount, heavy, light, libra]
+version: "1.1"
+unicode: "ebc2"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M7 20l10 0"></path>
   <path d="M6 6l6 -1l6 1"></path>
   <path d="M12 3l0 17"></path>

@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-engine">
+<!--
+tags: [car, motor, automotive, dashboard]
+category: Vehicles
+version: "1.46"
+unicode: "ef7e"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 10v6"></path>
   <path d="M12 5v3"></path>
   <path d="M10 5h4"></path>

@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circle-dotted-letter-j">
+<!--
+tags: [juliett, tenth-letter, consonant, join, jump, justify, journey, jury, jewel, jest]
+category: Letters
+unicode: "ff76"
+version: "3.11"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 8h4v6a2 2 0 1 1 -4 0"></path>
   <path d="M7.5 4.21v.01"></path>
   <path d="M4.21 7.5v.01"></path>

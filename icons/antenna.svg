@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-antenna">
+<!--
+tags: [reach, tv, network, connetion, signal, communication]
+version: "1.61"
+category: Devices
+unicode: "f094"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M20 4v8"></path>
   <path d="M16 4.5v7"></path>
   <path d="M12 5v16"></path>

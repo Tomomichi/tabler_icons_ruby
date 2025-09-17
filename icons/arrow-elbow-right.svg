@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-elbow-right">
+<!--
+tags: [bend, direction, turn, right, symbol, path, navigation, interface, ui, route]
+version: "2.11"
+unicode: "f9ee"
+category: Arrows
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M21 14v-6h-6"></path>
   <path d="M21 8l-9 9l-9 -9"></path>
 </svg>

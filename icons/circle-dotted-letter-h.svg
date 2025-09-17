@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circle-dotted-letter-h">
+<!--
+tags: [hotel, eighth-letter, consonant, home, hover, hold, height, haste, harmony, hoist]
+category: Letters
+unicode: "ff78"
+version: "3.11"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 16v-8m4 0v8"></path>
   <path d="M10 12h4"></path>
   <path d="M7.5 4.21v.01"></path>

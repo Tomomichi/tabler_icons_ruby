@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-number-11-small">
+<!--
+tags: [eleven, undecade, eleventh, undecuple, undecad, elevenfold, undecenary, undec, undecuplet, 11th]
+category: Numbers
+version: "2.38"
+unicode: "fce4"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M8 8h1v8"></path>
   <path d="M14 8h1v8"></path>
 </svg>

@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-math-off">
+<!--
+category: Math
+tags: [subject, count, plus, minus, times]
+unicode: "f409"
+version: "1.94"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M14 19l2.5 -2.5"></path>
   <path d="M18.5 14.5l1.5 -1.5"></path>
   <path d="M3 3l18 18"></path>

@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-building-bridge">
+<!--
+tags: [architecture, urban, river, overpass, city, countryside]
+category: Buildings
+version: "1.1"
+unicode: "ea4b"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M6 5l0 14"></path>
   <path d="M18 5l0 14"></path>
   <path d="M2 15l20 0"></path>

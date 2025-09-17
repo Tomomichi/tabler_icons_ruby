@@ -1,3 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-letter-i-small">
+<!--
+tags: [i, india, ninth, letter, alphabet, character, typeface, glyph, script, symbol]
+category: Letters
+version: "2.38"
+unicode: "fccf"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M12 8v8"></path>
 </svg>

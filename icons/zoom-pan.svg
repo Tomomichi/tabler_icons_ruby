@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-zoom-pan">
+<!--
+tags: [enlargement, shifting, magnifier]
+category: Map
+version: "1.68"
+unicode: "f1de"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"></path>
   <path d="M17 17l-2.5 -2.5"></path>
   <path d="M10 4l2 -2l2 2"></path>

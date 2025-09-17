@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-prison">
+<!--
+tags: [jail, policeman, police, cop, handcuff, arrest, prisoner, thief]
+version: "1.45"
+category: Map
+unicode: "ef79"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M18 4v16"></path>
   <path d="M14 4v16"></path>
   <path d="M6 4v5"></path>

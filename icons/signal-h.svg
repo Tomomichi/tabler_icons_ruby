@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-signal-h">
+<!--
+tags: [network, connectivity, bars, communication, reception, antenna, transmission, coverage, signal-strength, wireless]
+version: "2.11"
+unicode: "f9fc"
+category: Devices
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 16v-8"></path>
   <path d="M14 8v8"></path>
   <path d="M10 12h4"></path>

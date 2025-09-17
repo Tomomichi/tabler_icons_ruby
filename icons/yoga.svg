@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-yoga">
+<!--
+tags: [pose, sport, meditation, fitness]
+version: "1.54"
+unicode: "f01f"
+category: Sport
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
   <path d="M4 20h4l1.5 -3"></path>
   <path d="M17 20l-1 -5h-5l1 -7"></path>

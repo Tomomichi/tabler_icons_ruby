@@ -1,4 +1,9 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-cloud-network">
+<!--
+tags: [connection, internet, communication, link, online, system, data, sharing, interactive, community]
+version: "2.34"
+unicode: "fc78"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 20h7"></path>
   <path d="M14 20h7"></path>
   <path d="M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>

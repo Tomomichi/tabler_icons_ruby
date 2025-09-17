@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-ted">
+<!--
+tags: [nonprofit, website, scientific, conferences, organised]
+category: Brand
+unicode: "f658"
+version: "1.119"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M2 8h4"></path>
   <path d="M4 8v8"></path>
   <path d="M13 8h-4v8h4"></path>

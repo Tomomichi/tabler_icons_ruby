@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-logic-xor">
+<!--
+tags: [gate, technology, electirical, it]
+category: Logic
+version: "1.74"
+unicode: "f247"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M22 12h-4"></path>
   <path d="M2 9h6"></path>
   <path d="M2 15h6"></path>

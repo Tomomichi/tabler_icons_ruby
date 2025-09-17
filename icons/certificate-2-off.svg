@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-certificate-2-off">
+<!--
+category: Document
+tags: [award, license, document, achievement, course, complete]
+version: "1.63"
+unicode: "f0cb"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M12 12a3 3 0 1 0 3 3"></path>
   <path d="M11 7h3"></path>
   <path d="M10 18v4l2 -1l2 1v-4"></path>

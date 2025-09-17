@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-logs">
+<!--
+category: Development
+tags: [records, history, entries, journal, document, notebook, archive, chronicle, report, data]
+unicode: "fea7"
+version: "3.1"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 12h.01"></path>
   <path d="M4 6h.01"></path>
   <path d="M4 18h.01"></path>

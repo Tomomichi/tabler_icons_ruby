@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-arrows-exchange-2">
+<!--
+category: Arrows
+tags: [direction, west, east]
+version: "1.70"
+unicode: "f1f3"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M17 10h-14l4 -4"></path>
   <path d="M7 14h14l-4 4"></path>
 </svg>

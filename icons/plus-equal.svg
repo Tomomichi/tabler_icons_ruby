@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-plus-equal">
+<!--
+tags: [math, sign, adding, equation]
+category: Math
+version: "2.6"
+unicode: "f7ad"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 7h6"></path>
   <path d="M7 4v6"></path>
   <path d="M20 16h-6"></path>

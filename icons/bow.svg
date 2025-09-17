@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-bow">
+<!--
+tags: [arrow, archer, hunt, hunter]
+category: Sport
+version: "1.61"
+unicode: "f096"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M17 3h4v4"></path>
   <path d="M21 3l-15 15"></path>
   <path d="M3 18h3v3"></path>

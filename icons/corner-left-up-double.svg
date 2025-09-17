@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-corner-left-up-double">
+<!--
+tags: [arrow, point, above, top]
+category: Arrows
+version: "1.39"
+unicode: "ee4b"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M18 19h-6a3 3 0 0 1 -3 -3v-7"></path>
   <path d="M13 13l-4 -4l-4 4m8 -5l-4 -4l-4 4"></path>
 </svg>

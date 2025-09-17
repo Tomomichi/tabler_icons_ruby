@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-device-desktop-exclamation">
+<!--
+category: Devices
+tags: [alert, notice, warning, caution, attention, signal, notify, announce, indicate, alarm]
+version: "2.10"
+unicode: "f865"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M15 16h-11a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v7"></path>
   <path d="M7 20h8"></path>
   <path d="M9 16v4"></path>

@@ -1,4 +1,10 @@
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-hdr">
+<!--
+tags: [high, dynamic, range, photography, contrast, intensity, clarity, capability, richness, image]
+category: Photography
+version: "2.18"
+unicode: "fa7b"
+-->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 16v-8"></path>
   <path d="M7 8v8"></path>
   <path d="M3 12h4"></path>
